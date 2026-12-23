@@ -457,7 +457,7 @@ podSecurityContext:
 securityContext:
   capabilities:
     add:
-    - CAP_CHOWN
+    - CHOWN
   # readOnlyRootFilesystem: true
   # runAsNonRoot: true
   # runAsUser: 1000
